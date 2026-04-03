@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hhshice'blog</title>
+    <meta
+      name="description"
+      content="AI Agent Engineer personal homepage. Building reliable, production-ready agent systems."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <header class="site-header">
+      <a class="brand" href="#top">hhshice</a>
+      <nav class="nav">
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top" class="container">
+      <section class="hero reveal">
+        <p class="badge">OPEN TO AI AGENT ROLES</p>
+        <h1>HELLO AI</h1>
+        <p class="lead">
+          我专注于 Agent 架构设计、多工具编排、RAG 与评估体系，目标是把原型能力稳定地交付到真实业务中。
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact">联系我</a>
+          <a class="btn ghost" href="https://github.com/yourname" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </section>
+
+      <section id="about" class="panel reveal">
+        <h2>关于我</h2>
+        <p>
+          你好，我是hhshice。当前聚焦 AI Agent 工程化，擅长将 LLM、工具调用、记忆、检索和评估闭环整合为可维护系统。
+        </p>
+        <div class="grid two">
+          <article>
+            <h3>技术栈</h3>
+            <ul>
+              <li>Python</li>
+              <li>LangGraph / LangChain, OpenAI API</li>
+              <li>RAG, Vector DB</li>
+              <li>Function Calling / Tool Selection</li>
+            </ul>
+          </article>
+          <article>
+            <h3>我关注的结果</h3>
+            <ul>
+              <li>任务成功率与稳定性</li>
+              <li>响应时延与调用成本</li>
+              <li>可观测性与可回放调试</li>
+              <li>上线后的持续迭代效率</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="panel reveal">
+        <h2>代表项目</h2>
+        <div class="grid three">
+          <article class="card">
+            <h3>Agent Workflow Copilot</h3>
+            <p>为内部运营流程提供多步骤任务代理，联动知识库、工单系统与审批系统。</p>
+            <p class="meta">Python / LangGraph / FastAPI / PostgreSQL</p>
+          </article>
+          <article class="card">
+            <h3>RAG QA Platform</h3>
+            <p>构建企业文档问答平台，包含离线评估与在线观测，降低幻觉并提升可解释性。</p>
+            <p class="meta">OpenAI API / Vector DB / Redis</p>
+          </article>
+          <article class="card">
+            <h3>Tool-Using Data Agent</h3>
+            <p>设计可调用 SQL、BI 和报表生成器的分析 Agent，缩短业务分析交付周期。</p>
+            <p class="meta">Function Calling / SQL / Dashboards</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="panel reveal">
+        <h2>联系我</h2>
+        <p>如果你正在招聘 AI Agent Engineer，欢迎联系我交流。</p>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:yourname@email.com">hhshice@gmail.com</a></li>
+          <li>GitHub: <a href="https://github.com/yourname" target="_blank" rel="noreferrer">hhshice</a></li>
+          <li>LinkedIn: <a href="https://linkedin.com/in/yourname" target="_blank" rel="noreferrer">yourname</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> YOUR NAME. Built for AI Agent opportunities.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,278 @@
+:root {
+  --bg: #f4f7fb;
+  --ink: #0f172a;
+  --ink-soft: #334155;
+  --brand: #0b5fff;
+  --brand-2: #ef7f1a;
+  --panel: #ffffffd9;
+  --line: #d9e2ef;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Noto Sans SC", sans-serif;
+  color: var(--ink);
+  background: linear-gradient(165deg, #f8fbff 0%, #eef4fa 42%, #ecf1f8 100%);
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.bg-glow {
+  position: fixed;
+  z-index: 0;
+  border-radius: 999px;
+  filter: blur(70px);
+  pointer-events: none;
+}
+
+.bg-glow-1 {
+  width: 320px;
+  height: 320px;
+  top: -60px;
+  right: -70px;
+  background: rgba(11, 95, 255, 0.28);
+}
+
+.bg-glow-2 {
+  width: 280px;
+  height: 280px;
+  left: -90px;
+  bottom: 12%;
+  background: rgba(239, 127, 26, 0.22);
+}
+
+.site-header,
+.container,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.site-header {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+}
+
+.nav a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: var(--brand);
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 8px 20px 50px;
+}
+
+.hero {
+  padding: 44px 40px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(140deg, #ffffffed 0%, #f8fbffea 100%);
+  box-shadow: var(--shadow);
+}
+
+.badge {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #0b5fff1a;
+  color: #1146ab;
+  font-family: "Space Grotesk", sans-serif;
+  letter-spacing: 0.06em;
+  font-size: 0.82rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Space Grotesk", sans-serif;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  line-height: 1.18;
+  max-width: 760px;
+}
+
+.lead {
+  margin-top: 18px;
+  font-size: 1.03rem;
+  color: var(--ink-soft);
+  max-width: 700px;
+}
+
+.hero-actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  border-radius: 12px;
+  padding: 10px 16px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn.primary {
+  background: var(--brand);
+  color: #fff;
+}
+
+.btn.ghost {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: #fff;
+}
+
+.panel {
+  margin-top: 20px;
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.panel h2 {
+  font-size: 1.4rem;
+  margin-bottom: 14px;
+}
+
+.panel p {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+}
+
+ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+li {
+  margin: 6px 0;
+}
+
+.grid {
+  display: grid;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.card h3 {
+  font-size: 1.04rem;
+  margin-bottom: 8px;
+}
+
+.meta {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.contact-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.contact-list a {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.site-footer {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 16px 20px 26px;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 550ms ease, transform 550ms ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+  .grid.two,
+  .grid.three {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 30px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .panel {
+    padding: 24px 18px;
+  }
+}
